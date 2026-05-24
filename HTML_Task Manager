@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title> Task Manager</title>
+
+</head>
+
+<body>
+
+<form id="task-form">
+
+ <input id="task-input" type="text" placeholder="Enter a task" />
+
+ <button id="add-btn" type="submit">Add Task</button>
+
+</form>
+
+<ul id="task-list"></ul>
+
+<script>
+
+cons form = document.getElementById("task-form");
+
+cons input = document.getElementById("task-input");
+
+cons tasklist = document.getElementById("task-list"):
+
+form.addEventListener("Submit", function(event) {event.preventDefault();
+
+cons TaskText = input.value.trim();
+
+if (TaskText ==="") {
+
+alert ("Please enter a task");
+
+return;
+
+}
+
+cons li = document.CreateElement("button");
+
+li.teskContent = taskText + " ";
+
+removeBtn.adEventListener("click", function () {
+
+li.remove();
+
+});
+
+li.appendChild(removeBtn);
+
+taskList.appendChild(Li);
+
+input.value = " ";
+
+});
+
+
+
+</script>
+
+</body>
+
+</html>
